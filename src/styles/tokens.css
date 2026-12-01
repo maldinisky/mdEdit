@@ -1,0 +1,82 @@
+/* 语义化设计变量。浅色为默认，深色通过 [data-theme="dark"] 覆盖。 */
+:root {
+  --font-ui: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC",
+    "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", "Fira Code", Consolas, "SF Mono", Menlo,
+    "Microsoft YaHei", monospace;
+  --font-content: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC",
+    "Hiragino Sans GB", "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif;
+
+  --bg: #ffffff;
+  --bg-subtle: #f6f7f9;
+  --bg-elevated: #ffffff;
+  --bg-hover: #eceef2;
+  --bg-active: #e2e5ea;
+  --fg: #1f2328;
+  --fg-muted: #656d76;
+  --fg-faint: #8c959f;
+  --border: #d9dde3;
+  --border-strong: #c3c9d1;
+  --accent: #2f6feb;
+  --accent-fg: #ffffff;
+  --accent-soft: #dbe7ff;
+  --danger: #d1242f;
+  --warning: #bf8700;
+  --success: #1a7f37;
+  --selection: #b8d1ff;
+  --shadow: 0 8px 24px rgba(31, 35, 40, 0.14);
+
+  --code-bg: #f3f4f6;
+  --code-fg: #1f2328;
+  --code-keyword: #cf222e;
+  --code-string: #0a3069;
+  --code-comment: #6e7781;
+  --code-heading: #0550ae;
+  --code-link: #0969da;
+  --code-emphasis: #953800;
+  --code-quote: #57606a;
+  --code-punct: #8c959f;
+
+  --tabbar-h: 36px;
+  --statusbar-h: 24px;
+  --sidebar-w: 240px;
+  --radius: 6px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #1e1f22;
+  --bg-subtle: #191a1d;
+  --bg-elevated: #26282c;
+  --bg-hover: #2b2d31;
+  --bg-active: #34373c;
+  --fg: #e6e6e6;
+  --fg-muted: #a0a4ab;
+  --fg-faint: #6f747b;
+  --border: #33363b;
+  --border-strong: #45494f;
+  --accent: #5b9dff;
+  --accent-fg: #0b0f16;
+  --accent-soft: #1f3250;
+  --danger: #ff6b6b;
+  --warning: #e3b341;
+  --success: #56d364;
+  --selection: #2d4a7a;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+
+  --code-bg: #26282c;
+  --code-fg: #e6e6e6;
+  --code-keyword: #ff7b72;
+  --code-string: #a5d6ff;
+  --code-comment: #8b949e;
+  --code-heading: #79c0ff;
+  --code-link: #58a6ff;
+  --code-emphasis: #ffa657;
+  --code-quote: #8b949e;
+  --code-punct: #6f747b;
+}
+
+:root {
+  color-scheme: light;
+}

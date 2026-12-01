@@ -1,0 +1,213 @@
+/*
+ * 打印 / PDF 导出样式。
+ * 渲染后的 HTML 放进 #print-root，打印时隐藏应用界面只保留它；强制浅色。
+ */
+
+#print-root {
+  display: none;
+}
+
+@media print {
+  @page {
+    margin: 20mm 18mm;
+  }
+
+  html,
+  body,
+  #app {
+    height: auto !important;
+    overflow: visible !important;
+    background: #fff !important;
+  }
+
+  #app {
+    display: none !important;
+  }
+
+  #print-root {
+    display: block;
+    color: #1f2328;
+    background: #fff;
+    font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB",
+      "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.7;
+  }
+}
+
+/* 文档排版：屏幕上的导出 HTML 与打印共用 */
+.print-doc {
+  max-width: 100%;
+  word-wrap: break-word;
+}
+.print-doc h1,
+.print-doc h2,
+.print-doc h3,
+.print-doc h4,
+.print-doc h5,
+.print-doc h6 {
+  font-weight: 650;
+  line-height: 1.3;
+  margin: 1.4em 0 0.6em;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+.print-doc h1 {
+  font-size: 2em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid #d9dde3;
+}
+.print-doc h2 {
+  font-size: 1.5em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid #d9dde3;
+}
+.print-doc h3 {
+  font-size: 1.25em;
+}
+.print-doc h4 {
+  font-size: 1.1em;
+}
+.print-doc p {
+  margin: 0.6em 0;
+  orphans: 3;
+  widows: 3;
+}
+.print-doc a {
+  color: #0969da;
+  text-decoration: underline;
+}
+.print-doc code {
+  font-family: "JetBrains Mono", "Cascadia Code", Consolas, "SF Mono", Menlo, monospace;
+  font-size: 0.875em;
+}
+.print-doc :not(pre) > code {
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  background: #f3f4f6;
+  color: #953800;
+}
+.print-doc pre {
+  margin: 1em 0;
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: 1px solid #d9dde3;
+  background: #f6f8fa !important;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.print-doc pre code {
+  padding: 0;
+  background: none;
+}
+.print-doc blockquote {
+  margin: 1em 0;
+  padding: 0.2em 1em;
+  border-left: 3px solid #c3c9d1;
+  color: #656d76;
+}
+.print-doc hr {
+  border: 0;
+  border-top: 2px solid #d9dde3;
+  margin: 2em 0;
+}
+.print-doc ul,
+.print-doc ol {
+  padding-left: 1.8em;
+  margin: 0.6em 0;
+}
+.print-doc li {
+  margin: 0.2em 0;
+}
+.print-doc li.task-list-item {
+  list-style: none;
+  margin-left: -1.5em;
+}
+.print-doc li.task-list-item input {
+  margin-right: 0.5em;
+  vertical-align: middle;
+}
+.print-doc table {
+  border-collapse: collapse;
+  table-layout: auto;
+  width: 100%;
+  margin: 1em 0;
+  break-inside: auto;
+}
+.print-doc th,
+.print-doc td {
+  overflow-wrap: anywhere;
+  vertical-align: top;
+}
+.print-doc thead {
+  display: table-header-group;
+}
+.print-doc tr {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.print-doc th,
+.print-doc td {
+  border: 1px solid #d9dde3;
+  padding: 6px 12px;
+  text-align: left;
+}
+.print-doc th {
+  background: #f6f7f9;
+  font-weight: 600;
+}
+.print-doc img {
+  max-width: 100%;
+  height: auto;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.print-doc .katex-display {
+  margin: 1em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.print-doc .toc {
+  margin: 1em 0;
+  padding: 12px 16px;
+  border-radius: 6px;
+  border: 1px solid #d9dde3;
+  background: #f6f7f9;
+}
+.print-doc .toc-title {
+  font-size: 0.8em;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #656d76;
+  margin-bottom: 6px;
+}
+.print-doc .toc ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.print-doc .toc a {
+  color: inherit;
+  text-decoration: none;
+}
+.print-doc .footnotes {
+  margin-top: 2em;
+  padding-top: 0.8em;
+  border-top: 1px solid #d9dde3;
+  font-size: 0.875em;
+  color: #656d76;
+}
+.print-doc .footnotes h2 {
+  display: none;
+}
+.print-doc sup a {
+  text-decoration: none;
+}
+.print-doc .data-footnote-backref,
+.print-doc [data-footnote-backref] {
+  text-decoration: none;
+  margin-left: 4px;
+}

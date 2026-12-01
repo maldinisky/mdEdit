@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Development-process artifacts (screenshots taken while debugging, rejected icon drafts)
+docs/screenshot-*.png
+docs/icon-proposals/
+
+# Real documents dropped in here for local smoke testing may be private.
+# Only the synthetic sample is tracked.
+tests/samples/*
+!tests/samples/loose-syntax.md
+
+# Icon variants not referenced by tauri.conf.json (Microsoft Store / extra sizes).
+# Regenerate the full set with: npx tauri icon src-tauri/app-icon.svg
+src-tauri/icons/Square*Logo.png
+src-tauri/icons/StoreLogo.png
+src-tauri/icons/64x64.png

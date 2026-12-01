@@ -1,0 +1,17 @@
+{
+  "identifier": "com.mdedit.verify",
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "mdEdit Verify",
+        "width": 1200,
+        "height": 800,
+        "x": 30000,
+        "y": 30000,
+        "focus": false,
+        "dragDropEnabled": true
+      }
+    ]
+  }
+}
