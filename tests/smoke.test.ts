@@ -13,7 +13,8 @@ const samples = readdirSync(dir).filter((f) => f.endsWith(".md")).sort();
 describe("real-world documents load", () => {
   for (const name of samples) {
     it(name, async () => {
-      const md = readFileSync(join(dir, name), "utf8");
+      // Git 在 Windows 上可能以 CRLF 检出；编辑器内部一律按 LF 处理
+      const md = readFileSync(join(dir, name), "utf8").replace(/\r\n/g, "\n");
       const editor = await createHeadlessEditor(md);
       try {
         const out = editor.getMarkdown();

@@ -2,3 +2,8 @@
 *.png binary
 *.ico binary
 *.icns binary
+
+# Test inputs are compared against serializer output, keep them LF on every platform
+tests/fixtures/*.md text eol=lf
+tests/samples/*.md text eol=lf
+docs/sample.md text eol=lf
